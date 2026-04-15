@@ -1,0 +1,9 @@
+site_name: Calculator App Docs
+site_description: Documentation for the Python calculator app
+site_url: https://gsfs8809.github.io/SamsungAILecture/
+repo_url: https://github.com/gsfs8809/SamsungAILecture
+theme:
+  name: mkdocs
+nav:
+  - Home: index.md
+  - Usage: usage.md
